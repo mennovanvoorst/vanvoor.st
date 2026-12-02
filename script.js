@@ -799,7 +799,7 @@ if (!reducedMotion && "IntersectionObserver" in window) {
 const lang = () => (document.documentElement.lang === "nl" ? "nl" : "en");
 const descriptions = {
   en: document.querySelector('meta[name="description"]')?.content,
-  nl: "Software engineer en product builder bij Hilversum. Ik breng producten van de eerste schets tot productie, en AI doet een groot deel van het typwerk.",
+  nl: "Product engineer bij Hilversum. AI schrijft het meeste van mijn code, dus ik ga verder: e-commerce, data en de mensen die gebruiken wat ik bouw.",
 };
 const langButton = document.querySelector(".lang");
 const titles = { en: document.title, nl: document.documentElement.dataset.titleNl || document.title };

@@ -1,6 +1,6 @@
 # vanvoor.st 🦕
 
-The personal site of Menno van Voorst, software engineer and product builder.
+The personal site of Menno van Voorst, product engineer.
 
 Live at **[vanvoor.st](https://vanvoor.st/)**.
 
