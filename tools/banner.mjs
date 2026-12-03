@@ -1,6 +1,6 @@
 // node tools/banner.mjs [out-dir]
-// Renders tools/banner.html to a LinkedIn banner (1584×396): linkedin-banner.png (Dutch) and
-// linkedin-banner-en.png (English), in out-dir (default: the current folder). Not part of the site.
+// Renders tools/banner.html to a LinkedIn banner (1584×396): linkedin-banner.png in out-dir
+// (default: the current folder). Not part of the site.
 // Set CHROME to Chrome's path if it isn't found.
 
 import { execFileSync } from "node:child_process";
@@ -33,7 +33,7 @@ const chrome = [
 if (!chrome) throw new Error("Chrome not found; set CHROME=/path/to/chrome");
 
 const profile = mkdtempSync(join(tmpdir(), "banner-chrome-"));
-for (const [lang, name] of [["nl", "linkedin-banner.png"], ["en", "linkedin-banner-en.png"]]) {
+for (const name of ["linkedin-banner.png"]) {
   const out = join(outDir, name);
   execFileSync(chrome, [
     "--headless=new",
@@ -45,7 +45,7 @@ for (const [lang, name] of [["nl", "linkedin-banner.png"], ["en", "linkedin-bann
     `--window-size=${W},${H}`,
     "--virtual-time-budget=1500",
     `--screenshot=${out}`,
-    `${pathToFileURL(join(root, "tools/banner.html")).href}?lang=${lang}`,
+    pathToFileURL(join(root, "tools/banner.html")).href,
   ]);
   const png = readFileSync(out);
   const [w, h] = [png.readUInt32BE(16), png.readUInt32BE(20)];

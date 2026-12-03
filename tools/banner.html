@@ -1,45 +1,31 @@
 <!doctype html>
-<!-- The LinkedIn banner (1584×396), drawn with the site's own CSS and scene. Rendered by tools/banner.mjs.
-     LinkedIn puts the profile photo over the bottom left, so the scene keeps to the right. -->
-<html lang="nl" data-theme="light">
+<!-- The LinkedIn banner (1584×396): the site's scene on its own, no text. Rendered by tools/banner.mjs.
+     LinkedIn puts the profile photo over the bottom left, so the scene starts a third of the way in. -->
+<html lang="en" data-theme="light">
   <head>
     <meta charset="UTF-8" />
-    <script>
-      const q = new URLSearchParams(location.search);
-      document.documentElement.lang = q.get("lang") === "en" ? "en" : "nl";
-      if (q.get("theme") === "dark") document.documentElement.dataset.theme = "dark";
-    </script>
     <link rel="stylesheet" href="../style.css" />
     <style>
       html, body { width: 1584px; height: 396px; overflow: hidden; }
       :root { --px: 4px; }
-      main { width: auto; margin: 0; padding: 56px 72px 0; }
-      .lead { margin: 0; max-width: 780px; font-size: 40px; line-height: 1.3; }
-      .role { margin: 18px 0 0; font: 700 22px/1.2 var(--pixel); color: var(--muted); }
-
       /* One still moment instead of a wandering dino and drifting clouds. */
       .scene { position: fixed; inset: 0; height: auto; margin: 0; }
       .star { display: none; }
-      .tree.oak { left: 53%; }
-      .tree.elm { right: 3%; }
-      .dino { left: 74% !important; transform: none !important; }
+      .tree.oak { left: 34%; }
+      .tree.elm { right: 9%; }
+      .dino { left: 60% !important; transform: none !important; }
       .dino svg { transform: scaleX(-1) !important; animation: none !important; }
       .dino .frame-a { opacity: 1 !important; animation: none !important; }
       .dino .frame-b, .dino .frame-c { opacity: 0 !important; animation: none !important; }
       .dino .say { visibility: visible !important; }
       .dino .say::before { content: "rawr!"; }
       .cloud { animation: none !important; transform: none !important; left: auto; }
-      .cloud:nth-child(1) { left: 60%; top: 9% !important; }
-      .cloud:nth-child(2) { left: 79%; top: 22% !important; }
-      .cloud:nth-child(3) { left: 91%; top: 7% !important; }
+      .cloud:nth-child(1) { left: 14%; top: 14% !important; }
+      .cloud:nth-child(2) { left: 52%; top: 8% !important; }
+      .cloud:nth-child(3) { left: 71%; top: 24% !important; }
     </style>
   </head>
   <body>
-    <main>
-      <p class="lead" data-l="nl" lang="nl">Code was mijn <span class="hl mustard">puzzel</span>. AI loste hem op.<br />Nu zoek ik <span class="hl leaf">grotere puzzels</span>.</p>
-      <p class="lead" data-l="en">Code used to be my <span class="hl mustard">puzzle</span>. AI solved it.<br />So I found <span class="hl leaf">bigger ones</span>.</p>
-      <p class="role">Product engineer · vanvoor.st</p>
-    </main>
     <script src="../script.js"></script>
   </body>
 </html>
