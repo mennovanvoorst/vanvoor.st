@@ -35,7 +35,7 @@ robots.txt     the welcome mat for crawlers
 sitemap.xml    a very short map, generated
 llms.txt       the site in a nutshell, for AI assistants (written by hand)
 llms-full.txt  the whole page as Markdown, generated
-tools/         the build, the checks, the structured data and the share image
+tools/         the build, the checks, the structured data, the share image and the LinkedIn banner
 analysis/      notes behind the structured data (no need to deploy it)
 ```
 
