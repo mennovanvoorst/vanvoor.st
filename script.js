@@ -744,7 +744,7 @@ function launch() {
       say("ow.", 2200);
       setTimeout(() => {
         dino.classList.remove("crashed");
-        say(t("…still here", "…nog steeds hier"), 2000);
+        say(t("…still here", "…ik ben er nog"), 2000);
       }, 2400);
     } else {
       setTimeout(() => say(t("phew!", "pfoe!")), 400);
@@ -795,33 +795,59 @@ if (!reducedMotion && "IntersectionObserver" in window) {
   document.documentElement.classList.add("js");
 }
 
-/* NL / EN. Both languages are in the page; this flips <html lang> and remembers the choice. */
+/* NL / EN. Both languages are in the page; this flips <html lang> and remembers the choice.
+   The homepage also has its own address per language (/ and /nl/), so the address follows along. */
 const lang = () => (document.documentElement.lang === "nl" ? "nl" : "en");
+const descriptionMeta = document.querySelector('meta[name="description"]');
+// The English page carries the Dutch text in data-nl, the Dutch page the English one in data-en.
 const descriptions = {
-  en: document.querySelector('meta[name="description"]')?.content,
-  nl: "Product engineer bij Hilversum. AI schrijft het meeste van mijn code, dus ik ga verder: e-commerce, data en de mensen die gebruiken wat ik bouw.",
+  en: descriptionMeta?.dataset.en ?? descriptionMeta?.content,
+  nl: descriptionMeta?.dataset.nl ?? descriptionMeta?.content,
 };
 const langButton = document.querySelector(".lang");
 const titles = { en: document.title, nl: document.documentElement.dataset.titleNl || document.title };
+const addressFor = (l) => {
+  const alt = document.querySelector(`link[rel="alternate"][hreflang="${l}"]`);
+  return alt ? new URL(alt.href).pathname : null;
+};
 
 function setLang(l) {
+  const other = l === "nl" ? "en" : "nl";
   document.documentElement.lang = l;
-  langButton.textContent = l === "nl" ? "EN" : "NL";
-  langButton.lang = l === "nl" ? "en" : "nl";
+  // The 404 page has a plain button; the homepage a link whose label CSS swaps.
+  if (langButton.tagName === "BUTTON") langButton.textContent = other.toUpperCase();
+  else {
+    langButton.setAttribute("href", addressFor(other) || langButton.getAttribute("href"));
+    langButton.setAttribute("hreflang", other);
+  }
+  langButton.lang = other;
   langButton.setAttribute("aria-label", l === "nl" ? "Switch to English" : "Bekijk in het Nederlands");
-  document.querySelector('meta[name="description"]')?.setAttribute("content", descriptions[l]);
+  descriptionMeta?.setAttribute("content", descriptions[l]);
   document.title = titles[l];
+}
+
+// Keep the address in step with the language: a Dutch visitor on / ends up on /nl/.
+function syncAddress() {
+  const address = addressFor(lang());
+  if (address && address !== location.pathname && /^https?:$/.test(location.protocol)) {
+    try {
+      history.replaceState(null, "", address + location.search + location.hash);
+    } catch {}
+  }
 }
 
 if (langButton) {
   setLang(lang());
+  syncAddress();
   langButton.hidden = false;
-  langButton.addEventListener("click", () => {
+  langButton.addEventListener("click", (e) => {
+    e.preventDefault();
     const next = lang() === "nl" ? "en" : "nl";
     setLang(next);
     try {
       localStorage.setItem("lang", next);
     } catch {}
+    syncAddress();
   });
 }
 

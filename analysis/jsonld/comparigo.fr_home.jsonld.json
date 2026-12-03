@@ -1,0 +1,121 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.reshift.nl/#organization",
+      "name": "Reshift Digital",
+      "legalName": "Reshift Digital B.V.",
+      "url": "https://www.reshift.nl/",
+      "subOrganization": [
+        {
+          "@id": "https://www.kieskeurig.nl/#legal-entity"
+        },
+        {
+          "@id": "https://www.review.nl/#organization"
+        },
+        {
+          "@id": "https://www.opinigo.com/#organization"
+        },
+        {
+          "@id": "https://id.nl/#organization"
+        }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Nijverheidsweg 18",
+        "addressLocality": "Haarlem",
+        "postalCode": "2031 CP",
+        "addressCountry": "NL"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.kieskeurig.nl/#legal-entity",
+      "name": "Kieskeurig B.V.",
+      "legalName": "Kieskeurig B.V.",
+      "vatID": "NL857496074B01",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Nijverheidsweg 18",
+        "addressLocality": "Haarlem",
+        "postalCode": "2031 CP",
+        "addressCountry": "NL"
+      },
+      "parentOrganization": {
+        "@id": "https://www.reshift.nl/#organization"
+      },
+      "subOrganization": [
+        {
+          "@id": "https://www.kieskeurig.nl/#organization"
+        },
+        {
+          "@id": "https://www.kieskeurig.be/#organization"
+        },
+        {
+          "@id": "https://www.comparigo.fr/#organization"
+        },
+        {
+          "@id": "https://www.comparigo.de/#organization"
+        },
+        {
+          "@id": "https://www.comparigo.at/#organization"
+        },
+        {
+          "@id": "https://www.comparigo.co.uk/#organization"
+        },
+        {
+          "@id": "https://www.comparigo.ch/#organization"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.comparigo.fr/#organization",
+      "name": "Comparigo.fr",
+      "url": "https://www.comparigo.fr",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.comparigo.fr/comparigo.png"
+      },
+      "foundingDate": "1999",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Nijverheidsweg 18",
+        "addressLocality": "Haarlem",
+        "postalCode": "2031 CP",
+        "addressCountry": "NL"
+      },
+      "parentOrganization": {
+        "@id": "https://www.kieskeurig.nl/#legal-entity"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.comparigo.fr/#website",
+      "url": "https://www.comparigo.fr",
+      "name": "Comparigo.fr",
+      "publisher": {
+        "@id": "https://www.comparigo.fr/#organization"
+      },
+      "potentialAction": [
+        {
+          "@type": "SearchAction",
+          "target": "https://www.comparigo.fr/recherche?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      ],
+      "inLanguage": "fr"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.comparigo.fr/",
+      "url": "https://www.comparigo.fr/",
+      "name": "Comparigo.fr — comparer les prix et lire les avis",
+      "isPartOf": {
+        "@id": "https://www.comparigo.fr/#website"
+      },
+      "inLanguage": "fr"
+    }
+  ]
+}

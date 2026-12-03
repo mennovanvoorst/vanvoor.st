@@ -1,0 +1,394 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://remcodegraaf.com/#website",
+    "url": "https://remcodegraaf.com/",
+    "name": "Remco de Graaf",
+    "inLanguage": [
+      "en",
+      "nl"
+    ],
+    "publisher": {
+      "@id": "https://remcodegraaf.com/#person"
+    },
+    "mainEntity": {
+      "@id": "https://remcodegraaf.com/#person"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "@id": "https://remcodegraaf.com/#profilepage",
+    "url": "https://remcodegraaf.com/",
+    "name": "Remco de Graaf",
+    "inLanguage": "en",
+    "isPartOf": {
+      "@id": "https://remcodegraaf.com/#website"
+    },
+    "dateCreated": "2026-04-14T16:34:49+02:00",
+    "dateModified": "2026-11-01T17:55:00+01:00",
+    "primaryImageOfPage": {
+      "@id": "https://remcodegraaf.com/#portrait"
+    },
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "https://remcodegraaf.com/#person",
+      "name": "Remco de Graaf",
+      "alternateName": [
+        "Remco",
+        "R. de Graaf"
+      ],
+      "givenName": "Remco",
+      "familyName": "de Graaf",
+      "nationality": {
+        "@type": "Country",
+        "name": "Netherlands"
+      },
+      "gender": "Male",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://remcodegraaf.com/#portrait",
+        "url": "https://remcodegraaf.com/remco-de-graaf.jpg",
+        "width": 800,
+        "height": 800
+      },
+      "url": "https://remcodegraaf.com/",
+      "workLocation": {
+        "@type": "Place",
+        "name": "Reshift Digital",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Haarlem",
+          "addressRegion": "North Holland",
+          "addressCountry": "NL"
+        }
+      },
+      "jobTitle": "Managing Director",
+      "description": "Managing Director and co-owner of Reshift Digital, the largest tech-focused media company in the Netherlands, responsible for innovation, AI, content and community. A product innovator for more than 25 years and founder of Zoom.nl (started in 2003 as Zoom Magazine), Zoom Academy, Tech Academy and SkyStatus. Builds with AI himself, because he wants his view of the new rules to come from experience. Former editor-in-chief of Computer!Totaal, Focus and Discovery Magazine NL.",
+      "knowsLanguage": [
+        "nl",
+        "en",
+        "fr"
+      ],
+      "worksFor": {
+        "@type": "Organization",
+        "@id": "https://www.reshift.nl/#organization",
+        "name": "Reshift Digital",
+        "url": "https://www.reshift.nl/"
+      },
+      "alumniOf": [
+        {
+          "@type": "EducationalOrganization",
+          "name": "HU University of Applied Sciences Utrecht",
+          "sameAs": "https://www.wikidata.org/wiki/Q4372693"
+        },
+        {
+          "@type": "EducationalOrganization",
+          "name": "NCOI Opleidingen"
+        },
+        {
+          "@type": "OrganizationRole",
+          "roleName": "Editorial management",
+          "startDate": "1999",
+          "endDate": "2010",
+          "alumniOf": {
+            "@type": "Organization",
+            "name": "IDG Netherlands"
+          }
+        },
+        {
+          "@type": "OrganizationRole",
+          "roleName": "Shareholder, publisher and editor-in-chief",
+          "startDate": "2010",
+          "endDate": "2014",
+          "alumniOf": {
+            "@type": "Organization",
+            "name": "Focus Magazine"
+          }
+        },
+        {
+          "@type": "OrganizationRole",
+          "roleName": "Editor-in-chief",
+          "startDate": "2012",
+          "endDate": "2014",
+          "alumniOf": {
+            "@type": "Organization",
+            "name": "Discovery Magazine NL"
+          }
+        }
+      ],
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Bachelor's degree",
+          "educationalLevel": "Bachelor",
+          "name": "Journalism",
+          "recognizedBy": {
+            "@type": "EducationalOrganization",
+            "name": "HU University of Applied Sciences Utrecht"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Post-graduate",
+          "name": "Hoger Management",
+          "recognizedBy": {
+            "@type": "EducationalOrganization",
+            "name": "NCOI Opleidingen"
+          }
+        }
+      ],
+      "knowsAbout": [
+        {
+          "@type": "Thing",
+          "name": "Digital media"
+        },
+        {
+          "@type": "Thing",
+          "name": "Artificial intelligence"
+        },
+        {
+          "@type": "Thing",
+          "name": "Product innovation"
+        },
+        {
+          "@type": "Thing",
+          "name": "Online communities"
+        },
+        {
+          "@type": "Thing",
+          "name": "Publishing"
+        },
+        {
+          "@type": "Thing",
+          "name": "Agentic software engineering"
+        },
+        {
+          "@type": "Thing",
+          "name": "Business strategy"
+        },
+        {
+          "@type": "Thing",
+          "name": "E-learning"
+        },
+        {
+          "@type": "Thing",
+          "name": "Journalism"
+        },
+        {
+          "@type": "Thing",
+          "name": "Photography"
+        },
+        {
+          "@type": "Thing",
+          "name": "Search engine optimization"
+        }
+      ],
+      "performerIn": [
+        {
+          "@type": "Event",
+          "name": "Anatomie van een prompt: hoe je zelf AI leidt naar beter resultaat",
+          "startDate": "2025-06",
+          "inLanguage": "nl",
+          "location": {
+            "@type": "Place",
+            "name": "Amsterdam",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Amsterdam",
+              "addressCountry": "NL"
+            }
+          },
+          "superEvent": {
+            "@type": "Event",
+            "name": "E-commerce Live 2025",
+            "organizer": {
+              "@type": "Organization",
+              "name": "Emerce",
+              "url": "https://www.emerce.nl/"
+            }
+          }
+        },
+        {
+          "@type": "Event",
+          "name": "E-commerce Live 2024",
+          "startDate": "2024-06",
+          "inLanguage": "nl",
+          "location": {
+            "@type": "Place",
+            "name": "Amsterdam",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Amsterdam",
+              "addressCountry": "NL"
+            }
+          },
+          "organizer": {
+            "@type": "Organization",
+            "name": "Emerce",
+            "url": "https://www.emerce.nl/"
+          }
+        }
+      ],
+      "subjectOf": [
+        {
+          "@type": "AboutPage",
+          "url": "https://www.reshift.nl/en/about-reshift/management/",
+          "name": "Management: Kevin van Oosteren and Remco de Graaf - Reshift.nl",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "NewsArticle",
+          "url": "https://www.emerce.nl/nieuws/nieuwe-leiding-uitgever-reshift-digital",
+          "name": "Nieuwe leiding bij uitgever Reshift Digital - Emerce",
+          "datePublished": "2026-09-01T00:00:00+02:00"
+        },
+        {
+          "@type": "NewsArticle",
+          "url": "https://marketingreport.nl/kevin-van-oosteren-en-remco-de-graaf-leiden-reshift-digital",
+          "name": "Kevin van Oosteren en Remco de Graaf leiden Reshift Digital - Marketing Report",
+          "datePublished": "2026-08-31T00:00:00+02:00"
+        },
+        {
+          "@type": "NewsArticle",
+          "url": "https://www.reshift.nl/nieuws/reshift-digital-vernieuwt-de-directie-kevin-van-oosteren-en-remco-de-graaf-aan-het-roer/",
+          "name": "Reshift Digital vernieuwt de directie: Kevin van Oosteren en Remco de Graaf aan het roer - Reshift.nl",
+          "datePublished": "2026-08-31T00:00:00+02:00"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://nl.wikipedia.org/wiki/Focus_(tijdschrift)",
+          "name": "Focus (tijdschrift) - Wikipedia"
+        },
+        {
+          "@type": "NewsArticle",
+          "url": "https://www.villamedia.nl/artikel/computermagazine-pcm-stopt-na-39-jaar",
+          "name": "Computermagazine PCM stopt na 39 jaar - Villamedia",
+          "datePublished": "2022-08-05T00:00:00+02:00"
+        },
+        {
+          "@type": "NewsArticle",
+          "url": "https://www.adformatie.nl/customer-experience/focus-media-groep-samen-met-hub-uitgevers",
+          "name": "Focus Media Groep samen met HUB Uitgevers - Adformatie",
+          "datePublished": "2010-07-12T00:00:00+02:00"
+        },
+        {
+          "@type": "NewsArticle",
+          "url": "https://www.emerce.nl/wire/tech-awards-bekroont-beste-producten-2018",
+          "name": "Tech Awards bekroont beste producten 2018 - Emerce",
+          "datePublished": "2018-12-03T00:00:00+01:00"
+        },
+        {
+          "@type": "NewsArticle",
+          "url": "https://photoq.nl/focus-wordt-onderdeel-hub-uitgevers/",
+          "name": "Focus wordt onderdeel HUB Uitgevers - PhotoQ",
+          "datePublished": "2010-07-09T00:00:00+02:00"
+        },
+        {
+          "@type": "NewsArticle",
+          "url": "https://eustartups.news/dutch-digital-publisher-reshift-digital-hands-leadership-to-new-management-team/",
+          "name": "Dutch Digital Publisher Reshift Digital Hands Leadership to New Management Team - EU Startups News",
+          "datePublished": "2026-09-01T07:05:00+02:00",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "Article",
+          "url": "https://focusmagazine.nl/2024/01/10/tijdlijn-van-de-fotografie/",
+          "name": "Tijdlijn van de fotografie - Focus Magazine",
+          "datePublished": "2024-01-10T00:15:00+01:00",
+          "inLanguage": "nl"
+        },
+        {
+          "@type": "NewsArticle",
+          "url": "https://www.adformatie.nl/media/media/computertijdschrift-pcm-stopt-na-39-jaar",
+          "name": "Computertijdschrift PCM stopt na 39 jaar - Adformatie",
+          "datePublished": "2022-08-04T16:00:00+02:00",
+          "inLanguage": "nl"
+        },
+        {
+          "@type": "NewsArticle",
+          "url": "https://photoq.nl/focus-viert-100-jaar-met-extra-dik-magazine/",
+          "name": "Focus viert 100 jaar met extra dik magazine - PhotoQ",
+          "datePublished": "2014-02-03T00:00:00+01:00",
+          "inLanguage": "nl"
+        },
+        {
+          "@type": "NewsArticle",
+          "url": "https://www.villamedia.nl/artikel/de-jager-hoofdredacteur-idg-titels",
+          "name": "De Jager hoofdredacteur IDG-titels - Villamedia",
+          "datePublished": "2010-08-06T09:52:00+02:00",
+          "inLanguage": "nl"
+        },
+        {
+          "@type": "NewsArticle",
+          "url": "https://www.dutchcowboys.nl/online/19474",
+          "name": "Computer!Totaal maakt magazine mbv Social Media en Office 2010 - Dutchcowboys",
+          "datePublished": "2010-04-17T10:06:00+02:00",
+          "inLanguage": "nl"
+        },
+        {
+          "@type": "NewsArticle",
+          "url": "https://photofacts.nl/magazines/wordt-hoofdredacteur-bij-zoomnl",
+          "name": "Wordt hoofdredacteur bij Zoom.nl - Photofacts",
+          "datePublished": "2009-03-19T19:23:00+01:00",
+          "inLanguage": "nl"
+        }
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/remcodegraaf/",
+        "https://github.com/remcodegraaf",
+        "https://www.crunchbase.com/person/remco-de-graaf",
+        "https://twitter.com/remcodegraaf",
+        "https://skystatus.pro/about",
+        "https://id.nl/auteur/remco-de-graaf",
+        "https://zoom.nl/auteur/remco-de-graaf",
+        "https://zoom.nl/profiel/remco",
+        "https://www.frankwatching.com/archive/author/remco-de-graaf/"
+      ]
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "NewsMediaOrganization",
+        "@id": "https://zoom.nl/#organization",
+        "name": "Zoom.nl",
+        "alternateName": "Zoom Magazine",
+        "url": "https://zoom.nl/",
+        "foundingDate": "2003",
+        "founder": {
+          "@id": "https://remcodegraaf.com/#person"
+        }
+      },
+      {
+        "@type": "EducationalOrganization",
+        "@id": "https://zoomacademy.nl/#org",
+        "name": "Zoom Academy",
+        "url": "https://zoomacademy.nl/",
+        "founder": {
+          "@id": "https://remcodegraaf.com/#person"
+        }
+      },
+      {
+        "@type": "EducationalOrganization",
+        "@id": "https://techacademy.id.nl/#org",
+        "name": "Tech Academy",
+        "url": "https://techacademy.id.nl/",
+        "founder": {
+          "@id": "https://remcodegraaf.com/#person"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://skystatus.pro/#org",
+        "name": "SkyStatus",
+        "url": "https://skystatus.pro/",
+        "founder": {
+          "@id": "https://remcodegraaf.com/#person"
+        }
+      }
+    ]
+  }
+]

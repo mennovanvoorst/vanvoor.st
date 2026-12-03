@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://vanvoor.st/",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://vanvoor.st/#me",
+    "name": "Menno van Voorst",
+    "url": "https://vanvoor.st/",
+    "image": "https://vanvoor.st/me.jpg",
+    "email": "mailto:menno@vanvoor.st",
+    "jobTitle": "Product engineer",
+    "description": "Product engineer who builds across tech, e-commerce, data and people, with AI writing most of the code.",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Reshift Digital"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Hogeschool Utrecht"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Kortenhoef",
+      "addressCountry": "NL"
+    },
+    "knowsAbout": [
+      "Software engineering",
+      "Product design",
+      "E-commerce",
+      "Affiliate marketing",
+      "Data pipelines",
+      "UX design",
+      "AI-assisted development",
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Astro",
+      "Node.js"
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/vanvoorst/",
+      "https://github.com/mennovanvoorst"
+    ]
+  }
+}

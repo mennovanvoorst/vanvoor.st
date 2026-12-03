@@ -1,0 +1,147 @@
+# Menno van Voorst
+
+> Product engineer in Kortenhoef, near Hilversum (the Netherlands). The full text of https://vanvoor.st/, in English and in Dutch. Generated from the page; the page is the source.
+
+## English (https://vanvoor.st/)
+
+Product engineer in Kortenhoef, near Hilversum.
+
+Code used to be my puzzle. AI solved it. So I found bigger ones.
+
+I'm Menno, and I build things. I wrote my first code at twelve. Later I studied Communication & Multimedia Design at Hogeschool Utrecht and graduated in 2020 as half a UX'er. But for years, the code itself was the puzzle I loved.
+
+Then AI got good at that puzzle. I could mourn it, or I could use it. I chose to use it. Now I build things I could never have built on my own, and I go further than the code: into e-commerce, into data, into what people actually do with what I make.
+
+Because “developer” isn't enough anymore. What counts is knowing the rest: how a retailer's feed becomes a price on a page, why the data says one thing and users say another, and what makes people come back. AI can write the code. It can't feel which call is right.
+
+I build for people. Get that right, and the rest follows.
+
+### What I like to work on
+
+**Bigger puzzles than code.** Products where tech, commerce, data and people all have to fit.
+
+**Things that serve something bigger.** Like a neighbourhood pulling something off together.
+
+**Messy data made useful.** A heap of feeds that don't agree? Great.
+
+**Close to users.** Data tells me what they do. Talking to them tells me why.
+
+**Testing over arguing.** With people who are curious about how AI changes building.
+
+### Work
+
+#### [PeerPep](https://peerpep.eu/) (2020 – now)
+
+Group challenges for neighbourhoods, classes and clubs. Nobody wins alone, and the reward waits at the shop around the corner. It has changed shape a few times: bikes with sensors, then a portal for people working from home, now an app. Along the way we once built our own idea of how people should connect, without watching how they actually do. It was the wrong way to bring them together, and I haven't forgotten that lesson. I designed the platform in Figma and built the web portal in React and TypeScript. Now I'm co-owner and the only developer, working directly with the majority owner across the whole stack, including the React Native app on the [App Store](https://apps.apple.com/nl/app/peerpep/id1565322574) and [Google Play](https://play.google.com/store/apps/details?id=com.peerpep.peerpep).
+
+#### [Kieskeurig.nl](https://www.kieskeurig.nl/) (2024 – now, at Reshift Digital)
+
+Where tech, commerce and data meet. A Dutch price comparison site, with sister sites abroad like [Comparigo.fr](https://www.comparigo.fr/) and [Comparigo.de](https://www.comparigo.de/). About 2,000 retailer feeds, in different formats and languages, have to become one catalogue of more than 15 million products and 150 million prices. I built the front end and look after the C# backend that makes that happen. Recently I rebuilt the pipeline that adds new products, with LLMs turning messy feed data into actions: from a nightly batch of 100k that failed half the time to about 800k a day, at roughly 75% lower LLM cost.
+
+#### KPN (2021 – 2023, via Ordina and Saxum)
+
+Self-service tools in the KPN app and website that connect to a customer's modem, so people can fix problems without calling support. I turned designs for long, multi-step flows into StencilJS web components. They read device data through an API and pick the next step from it, including polling to see when a modem is back online. I also moved older tools from Angular and React to StencilJS and gave each of them Jest and Cypress tests.
+
+#### Ordina (2020 – 2022)
+
+A data strategist's models, put in the hands of doctors. For UMC Groningen I worked on a tool that gives treatment advice for kidney patients. The React front end sends patient data to the R models, through a Node service that runs them and stores the results so doctors can look them up later.
+
+#### Tweakers (2019, internship)
+
+In a UX team of four designers at one of the biggest tech sites in the Netherlands. I wrote A/B tests in JavaScript and CSS and ran them on the live site, which settled a good number of design discussions. It's also where I learned that users sometimes say something different from what the data shows, and that both are right. I also set up the team's Sketch library so we could make prototypes faster.
+
+### On the side
+
+#### SLNT.stream (2020 – 2022, with friends)
+
+Watch YouTube in sync with your favourite Twitch streamer. A React front end and Node backend keep everyone's video in sync over WebSockets, with Twitch login, a Chrome extension that puts the player right on the Twitch page, and chat commands. It ran on a DigitalOcean server with NGINX, Redis and PostgreSQL. It's offline now, but the code is on GitHub: the [front end](https://github.com/mennovanvoorst/slnt-web), the [backend](https://github.com/mennovanvoorst/slnt-node) and the [Twitch](https://github.com/mennovanvoorst/slnt-twitch) and [YouTube](https://github.com/mennovanvoorst/slnt-youtube) bots.
+
+#### [Q4Care](https://q4care-opleidingen.nl/) (freelance)
+
+A portal where course participants download their certificates and find course material. I built the front end, the back end and the PDFs.
+
+### How I work
+
+**listen** → **sketch** → **build** → **ship** → **watch** → **repeat**
+
+AI took over the typing. Every step of the loop is still mine. I use AI at each one: to make sense of research and data, to turn sketches into working code, and for the refactoring nobody wants to do. I review what it makes and decide what stays.
+
+Most of my work is in JavaScript and TypeScript: React, Next.js, Astro and Node. At Kieskeurig I also write C# for the product data pipeline. I'm not attached to one stack, though. With AI doing a lot of the typing, I'm happy to work wherever the problem is.
+
+I work best close to the people I'm building for. I figure things out on my own, say so when something's off, and usually have a joke ready for standup. I pay attention to the things that rarely make it into a ticket, like empty states and error messages.
+
+### Say hi
+
+Want to talk about any of this? Building, AI, messy data, or something you're working on yourself: I'm always up for a coffee. Email me at [menno@vanvoor.st](mailto:menno@vanvoor.st), or find me on [LinkedIn](https://www.linkedin.com/in/vanvoorst/), [GitHub](https://github.com/mennovanvoorst) and [Instagram](https://www.instagram.com/potjemoes).
+
+## Nederlands (https://vanvoor.st/nl/)
+
+Product engineer in Kortenhoef, bij Hilversum.
+
+Code was mijn puzzel. AI loste hem op. Nu zoek ik grotere puzzels.
+
+Ik ben Menno, en ik bouw dingen. Mijn eerste code schreef ik toen ik twaalf was. Later studeerde ik Communication & Multimedia Design aan de Hogeschool Utrecht, waar ik in 2020 afstudeerde als halve UX'er. Maar jarenlang was de code zelf de puzzel waar ik van hield.
+
+Toen werd AI goed in die puzzel. Daar kon ik om treuren, of ik kon het gebruiken. Ik koos voor dat laatste. Nu bouw ik dingen die ik in mijn eentje nooit had kunnen maken, en ga ik verder dan de code: ik duik in e-commerce, in data en in wat mensen echt doen met wat ik maak.
+
+Want „developer” is niet meer genoeg. Het gaat om de rest: hoe de feed van een winkel een prijs op een pagina wordt, waarom de data het ene zegt en gebruikers het andere, en waarom mensen terugkomen. AI kan de code schrijven. Het kan niet aanvoelen welke keuze klopt.
+
+Ik bouw voor mensen. Doe je dat goed, dan volgt de rest.
+
+### Waar ik graag aan werk
+
+**Grotere puzzels dan code.** Producten waarin techniek, commerce, data en mensen allemaal in elkaar moeten passen.
+
+**Dingen die bijdragen aan iets groters.** Zoals een buurt die samen iets voor elkaar krijgt.
+
+**Rommelige data bruikbaar maken.** Een berg feeds die elkaar tegenspreken? Mooi.
+
+**Dicht bij gebruikers.** Data vertelt me wat ze doen. Een gesprek vertelt me waarom.
+
+**Testen in plaats van discussiëren.** Met mensen die nieuwsgierig zijn naar hoe AI het bouwen verandert.
+
+### Werk
+
+#### [PeerPep](https://peerpep.eu/) (2020 – nu)
+
+Groepsuitdagingen voor buurten, klassen en clubs. Niemand wint alleen, en de beloning wacht bij de winkel om de hoek. Het veranderde een paar keer van vorm: fietsen met sensoren, toen een portaal voor thuiswerkers, nu een app. Onderweg bouwden we een keer ons eigen idee van hoe mensen contact zouden moeten maken, zonder te kijken hoe ze dat echt doen. Het was de verkeerde manier om ze samen te brengen, en die les ben ik niet vergeten. Ik ontwierp het platform in Figma en bouwde het webportaal in React en TypeScript. Inmiddels ben ik mede-eigenaar en de enige developer. Ik werk direct samen met de meerderheidsaandeelhouder en doe de hele stack, inclusief de React Native-app in de [App Store](https://apps.apple.com/nl/app/peerpep/id1565322574) en [Google Play](https://play.google.com/store/apps/details?id=com.peerpep.peerpep).
+
+#### [Kieskeurig.nl](https://www.kieskeurig.nl/) (2024 – nu, bij Reshift Digital)
+
+Waar techniek, commerce en data samenkomen. Een Nederlandse prijsvergelijker, met zustersites in het buitenland zoals [Comparigo.fr](https://www.comparigo.fr/) en [Comparigo.de](https://www.comparigo.de/). Zo'n 2.000 feeds van winkels, in verschillende formaten en talen, moeten samen één catalogus worden van ruim 15 miljoen producten en 150 miljoen prijzen. Ik bouwde de frontend en beheer de C#-backend die dat voor elkaar krijgt. Onlangs heb ik de pijplijn voor nieuwe producten omgebouwd, met LLM's die rommelige feeddata omzetten in acties: van een nachtelijke batch van 100k die de helft van de keren mislukte naar zo'n 800k per dag, tegen ongeveer 75% lagere LLM-kosten.
+
+#### KPN (2021 – 2023, via Ordina en Saxum)
+
+Selfservicetools in de KPN-app en op de website die verbinding maken met het modem van de klant, zodat mensen problemen zelf kunnen oplossen zonder de klantenservice te bellen. Ontwerpen voor lange flows met meerdere stappen zette ik om in StencilJS-webcomponenten. Die lezen via een API apparaatgegevens uit en kiezen op basis daarvan de volgende stap, inclusief polling om te zien wanneer een modem weer online is. Ook zette ik oudere tools over van Angular en React naar StencilJS en schreef ik voor elk ervan Jest- en Cypress-tests.
+
+#### Ordina (2020 – 2022)
+
+De modellen van een datastrateeg, in handen van artsen. Voor het UMC Groningen werkte ik aan een tool die behandeladvies geeft voor nierpatiënten. De React-frontend stuurt patiëntgegevens naar de R-modellen, via een Node-service die ze draait en de uitkomsten opslaat, zodat artsen ze later kunnen terugzien.
+
+#### Tweakers (2019, stage)
+
+In een UX-team van vier designers bij een van de grootste techsites van Nederland. Ik schreef A/B-tests in JavaScript en CSS en draaide ze op de live site, wat heel wat ontwerpdiscussies beslechtte. Daar leerde ik ook dat gebruikers soms iets anders zeggen dan de data laat zien, en dat ze allebei gelijk hebben. Ook zette ik de Sketch-library van het team op, zodat we sneller prototypes konden maken.
+
+### Daarnaast
+
+#### SLNT.stream (2020 – 2022, met vrienden)
+
+Kijk YouTube synchroon met je favoriete Twitch-streamer. Een React-frontend en Node-backend houden ieders video gelijk via WebSockets, met Twitch-login, een Chrome-extensie die de speler direct op de Twitch-pagina zet, en chatcommando's. Het draaide op een DigitalOcean-server met NGINX, Redis en PostgreSQL. Het staat niet meer online, maar de code staat op GitHub: de [frontend](https://github.com/mennovanvoorst/slnt-web), de [backend](https://github.com/mennovanvoorst/slnt-node) en de [Twitch](https://github.com/mennovanvoorst/slnt-twitch)- en [YouTube](https://github.com/mennovanvoorst/slnt-youtube)-bot.
+
+#### [Q4Care](https://q4care-opleidingen.nl/) (freelance)
+
+Een portaal waar cursisten hun certificaten downloaden en lesmateriaal vinden. Ik bouwde de frontend, de backend en de pdf's.
+
+### Zo werk ik
+
+**luisteren** → **schetsen** → **bouwen** → **live zetten** → **kijken** → **herhalen**
+
+AI nam het typwerk over. Elke stap van de loop is nog steeds van mij. Ik zet AI bij elke stap in: om onderzoek en data te begrijpen, om van schetsen werkende code te maken en voor het refactorwerk waar niemand zin in heeft. Ik controleer wat eruit komt en beslis wat blijft.
+
+Het meeste werk doe ik in JavaScript en TypeScript: React, Next.js, Astro en Node. Bij Kieskeurig schrijf ik ook C# voor de productdatapijplijn. Aan één stack hang ik niet. Nu AI een groot deel van het typwerk doet, werk ik graag waar het probleem zit.
+
+Ik werk het liefst dicht bij de mensen voor wie ik bouw. Ik zoek dingen zelf uit, zeg het als iets niet klopt en heb meestal een grap klaar voor de standup. Ik let op de dingen die zelden in een ticket komen, zoals lege schermen en foutmeldingen.
+
+### Zeg hallo
+
+Zin om hier eens over te praten? Bouwen, AI, rommelige data, of iets waar je zelf mee bezig bent: ik ben altijd in voor een kop koffie. Mail me op [menno@vanvoor.st](mailto:menno@vanvoor.st), of je vindt me op [LinkedIn](https://www.linkedin.com/in/vanvoorst/), [GitHub](https://github.com/mennovanvoorst) en [Instagram](https://www.instagram.com/potjemoes).

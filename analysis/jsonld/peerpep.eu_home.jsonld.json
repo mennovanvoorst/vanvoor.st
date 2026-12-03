@@ -1,0 +1,142 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://peerpep.eu/#organisation",
+      "name": "Peerpep",
+      "legalName": "Peerpep B.V.",
+      "url": "https://peerpep.eu/",
+      "logo": "https://peerpep.eu/logo.png",
+      "email": "gerd@peerpep.eu",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rhônedreef 40",
+        "postalCode": "3561 VA",
+        "addressLocality": "Utrecht",
+        "addressCountry": "NL"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "KvK",
+        "value": "61053627"
+      },
+      "areaServed": "NL"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://peerpep.eu/#website",
+      "url": "https://peerpep.eu/",
+      "name": "Peerpep",
+      "description": "Challenges die je samen haalt, met je buurt, je klas of je club. Niet iedereen hoeft alles te doen. Voor gemeenten, scholen en werkgevers organiseren we het.",
+      "publisher": {
+        "@id": "https://peerpep.eu/#organisation"
+      },
+      "inLanguage": [
+        "nl",
+        "en"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://peerpep.eu/#webpage",
+      "url": "https://peerpep.eu/",
+      "name": "Peerpep · Samen iets bereiken met je buurt, klas of club",
+      "description": "Challenges die je samen haalt, met je buurt, je klas of je club. Niet iedereen hoeft alles te doen. Voor gemeenten, scholen en werkgevers organiseren we het.",
+      "inLanguage": "nl",
+      "isPartOf": {
+        "@id": "https://peerpep.eu/#website"
+      },
+      "about": {
+        "@id": "https://peerpep.eu/#organisation"
+      }
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://peerpep.eu/#app",
+      "name": "Peerpep",
+      "description": "Challenges die een groep samen haalt. Niet iedereen hoeft alles te doen: is genoeg van de groep klaar, dan telt een taak voor iedereen. Aan het eind ligt er een beloning bij de zaak om de hoek.",
+      "operatingSystem": "iOS, Android, web browser",
+      "applicationCategory": "SocialNetworkingApplication",
+      "url": "https://app.peerpep.eu",
+      "installUrl": [
+        "https://apps.apple.com/nl/app/peerpep/id1565322574",
+        "https://play.google.com/store/apps/details?id=com.peerpep.peerpep"
+      ],
+      "publisher": {
+        "@id": "https://peerpep.eu/#organisation"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://peerpep.eu/#faq",
+      "inLanguage": "nl",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Wat kost Peerpep voor een organisatie?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dat hangt af van wat je wilt organiseren en hoeveel wij erbij doen. In een kennismaking kijken we samen wat past. Voor deelnemers is meedoen op dit moment gratis."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hoe werkt een pilot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We beginnen klein, met één groep en één challenge. We bedenken hem samen, zetten hem samen neer en kijken na afloop samen wat het opleverde."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wat zie je na afloop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In het portaal zie je per challenge wie er meededen, welke taken de groep haalde en wat er geantwoord werd. Alles wat je organisatie in Peerpep heeft, kun je in één keer downloaden."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hoe zit het met de privacy van deelnemers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Deelnemers zien van elkaar alleen dat iemand heeft bijgedragen, niet wat hij antwoordde. Jij ziet de antwoorden op naam, in het portaal. Niemand ziet waar iemand precies is: Peerpep rekent met een plek die op ongeveer 800 meter is afgerond."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Moet ik een app installeren?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nee. Peerpep werkt ook in je browser, op app.peerpep.eu. Liever een app? Die is er voor iPhone en Android."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kost meedoen iets?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Op dit moment niet. Alle challenges op Peerpep zijn nu gratis."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wat als niet iedereen meedoet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dat hoeft ook niet. Elke taak heeft een drempel, bijvoorbeeld 60 procent van de groep. Haalt de groep die, dan telt de taak voor iedereen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kan ik meedoen zonder telefoon?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bij een challenge van een school of gemeente kan de organisator hem printen en jouw antwoorden later invoeren. Je telt dan net zo mee."
+          }
+        }
+      ]
+    }
+  ]
+}

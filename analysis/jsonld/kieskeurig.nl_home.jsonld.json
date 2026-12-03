@@ -1,0 +1,141 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.reshift.nl/#organization",
+      "name": "Reshift Digital",
+      "legalName": "Reshift Digital B.V.",
+      "url": "https://www.reshift.nl/",
+      "subOrganization": [
+        {
+          "@id": "https://www.kieskeurig.nl/#legal-entity"
+        },
+        {
+          "@id": "https://www.review.nl/#organization"
+        },
+        {
+          "@id": "https://www.opinigo.com/#organization"
+        },
+        {
+          "@id": "https://id.nl/#organization"
+        }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Nijverheidsweg 18",
+        "addressLocality": "Haarlem",
+        "postalCode": "2031 CP",
+        "addressCountry": "NL"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.kieskeurig.nl/#legal-entity",
+      "name": "Kieskeurig B.V.",
+      "legalName": "Kieskeurig B.V.",
+      "vatID": "NL857496074B01",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Nijverheidsweg 18",
+        "addressLocality": "Haarlem",
+        "postalCode": "2031 CP",
+        "addressCountry": "NL"
+      },
+      "parentOrganization": {
+        "@id": "https://www.reshift.nl/#organization"
+      },
+      "subOrganization": [
+        {
+          "@id": "https://www.kieskeurig.nl/#organization"
+        },
+        {
+          "@id": "https://www.kieskeurig.be/#organization"
+        },
+        {
+          "@id": "https://www.comparigo.fr/#organization"
+        },
+        {
+          "@id": "https://www.comparigo.de/#organization"
+        },
+        {
+          "@id": "https://www.comparigo.at/#organization"
+        },
+        {
+          "@id": "https://www.comparigo.co.uk/#organization"
+        },
+        {
+          "@id": "https://www.comparigo.ch/#organization"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.kieskeurig.nl/#organization",
+      "name": "Kieskeurig.nl",
+      "url": "https://www.kieskeurig.nl",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.kieskeurig.nl/kieskeurig.nl.png"
+      },
+      "foundingDate": "1999",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Nijverheidsweg 18",
+        "addressLocality": "Haarlem",
+        "postalCode": "2031 CP",
+        "addressCountry": "NL"
+      },
+      "parentOrganization": {
+        "@id": "https://www.kieskeurig.nl/#legal-entity"
+      },
+      "sameAs": [
+        "https://www.facebook.com/Kieskeurig.nl",
+        "https://www.instagram.com/kieskeurig_nl/",
+        "https://www.linkedin.com/company/kieskeurig/",
+        "https://www.youtube.com/user/KieskeurigTV",
+        "https://x.com/Kieskeurig_nl",
+        "https://nl.trustpilot.com/review/www.kieskeurig.nl"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.kieskeurig.nl/#website",
+      "url": "https://www.kieskeurig.nl",
+      "name": "Kieskeurig.nl",
+      "publisher": {
+        "@id": "https://www.kieskeurig.nl/#organization"
+      },
+      "potentialAction": [
+        {
+          "@type": "SearchAction",
+          "target": "https://www.kieskeurig.nl/search?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        },
+        {
+          "@type": "SubscribeAction",
+          "name": "Prijsdalers-nieuwsbrief",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://www.kieskeurig.nl/aanmelden-prijsdalers",
+            "actionPlatform": [
+              "https://schema.org/DesktopWebPlatform",
+              "https://schema.org/MobileWebPlatform"
+            ]
+          }
+        }
+      ],
+      "inLanguage": "nl"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.kieskeurig.nl/",
+      "url": "https://www.kieskeurig.nl/",
+      "name": "Kieskeurig.nl | Vergelijk prijzen, reviews en de beste deals",
+      "isPartOf": {
+        "@id": "https://www.kieskeurig.nl/#website"
+      },
+      "inLanguage": "nl"
+    }
+  ]
+}

@@ -81,7 +81,8 @@ main { padding: 4rem 0 2rem; line-height: 1.55; }
 :root:not([lang="nl"]) [data-l="nl"],
 :root[lang="nl"] [data-l="en"] { display: none !important; }
 .toggles { position: absolute; top: 0; right: 0; display: flex; gap: 0.4rem; }
-.toggles button {
+.toggles button,
+.toggles a {
   display: inline-flex;
   align-items: center;
   height: 1.6rem;
@@ -90,10 +91,12 @@ main { padding: 4rem 0 2rem; line-height: 1.55; }
   background: var(--rule);
   color: var(--ink);
   font: 700 0.75rem/1 var(--pixel);
+  text-decoration: none;
   cursor: pointer;
 }
 .toggles button[hidden] { display: none; }
-.toggles button:hover { background: var(--mustard); color: #1c1a17; }
+.toggles button:hover,
+.toggles a:hover { background: var(--mustard); color: #1c1a17; }
 .theme svg { width: 0.9rem; height: 0.9rem; }
 .theme[data-show="sun"] .moon,
 .theme[data-show="moon"] .sun { display: none; }

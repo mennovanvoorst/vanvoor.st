@@ -1,0 +1,320 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.kevinvanoosteren.nl/#website",
+      "url": "https://www.kevinvanoosteren.nl/",
+      "name": "Kevin van Oosteren",
+      "inLanguage": [
+        "nl",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://www.kevinvanoosteren.nl/#person"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://www.kevinvanoosteren.nl/en/#profilepage",
+      "url": "https://www.kevinvanoosteren.nl/en/",
+      "name": "Kevin van Oosteren",
+      "description": "Kevin van Oosteren is Managing Director and co-owner of Reshift Digital, the largest tech-focused media company in the Netherlands.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.kevinvanoosteren.nl/#website"
+      },
+      "dateCreated": "2026-11-06T00:00:00+01:00",
+      "dateModified": "2026-11-24T00:00:00+01:00",
+      "primaryImageOfPage": {
+        "@id": "https://www.kevinvanoosteren.nl/#portrait"
+      },
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "https://www.kevinvanoosteren.nl/#person",
+        "name": "Kevin van Oosteren",
+        "givenName": "Kevin",
+        "familyName": "van Oosteren",
+        "url": "https://www.kevinvanoosteren.nl/",
+        "image": {
+          "@type": "ImageObject",
+          "@id": "https://www.kevinvanoosteren.nl/#portrait",
+          "url": "https://www.kevinvanoosteren.nl/img/kevin-van-oosteren-vierkant.jpg",
+          "width": 800,
+          "height": 800,
+          "caption": "Portrait of Kevin van Oosteren"
+        },
+        "jobTitle": "Managing Director",
+        "description": "Managing Director and co-owner of Reshift Digital, the largest tech-focused media company in the Netherlands, responsible for commerce, performance and business development.",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://www.reshift.nl/#organization",
+          "name": "Reshift Digital",
+          "url": "https://www.reshift.nl/",
+          "sameAs": [
+            "https://www.wikidata.org/wiki/Q138496947"
+          ]
+        },
+        "memberOf": [
+          {
+            "@type": "OrganizationRole",
+            "roleName": "Member of the Supervisory Board and IT committee",
+            "startDate": "2026",
+            "memberOf": {
+              "@type": "Organization",
+              "name": "GS1 Nederland",
+              "url": "https://www.gs1.nl/"
+            }
+          },
+          {
+            "@type": "OrganizationRole",
+            "roleName": "Advisor & shareholder",
+            "startDate": "2025",
+            "memberOf": {
+              "@type": "Organization",
+              "name": "Oncore.ai",
+              "url": "https://oncore.ai/",
+              "subjectOf": [
+                {
+                  "@type": "NewsArticle",
+                  "name": "Persbericht Reshift, Oncore.ai",
+                  "url": "https://www.reshift.nl/nieuws/reshift-neemt-belang-in-oncore-ai-het-nieuwe-platform-voor-realtime-performance-data/"
+                },
+                {
+                  "@type": "NewsArticle",
+                  "name": "Silicon Canals",
+                  "url": "https://siliconcanals.com/reshift-acquires-stake-in-onbrdng/"
+                }
+              ]
+            }
+          }
+        ],
+        "knowsAbout": [
+          "Digital Strategy",
+          "E-commerce",
+          "Performance Marketing",
+          "AI & Innovation",
+          "Comparison Platforms",
+          "Consumer Reviews",
+          "Product Data & Standardisation",
+          "Agentic Commerce",
+          "Affiliate Marketing"
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/in/kevinvanoosteren/",
+          "https://www.wikidata.org/wiki/Q139679495",
+          "https://www.crunchbase.com/person/kevin-van-oosteren"
+        ],
+        "mainEntityOfPage": {
+          "@id": "https://www.kevinvanoosteren.nl/en/#profilepage"
+        },
+        "subjectOf": [
+          {
+            "@type": "AboutPage",
+            "url": "https://www.reshift.nl/en/about-reshift/management/",
+            "name": "Management: Kevin van Oosteren and Remco de Graaf | Reshift.nl",
+            "inLanguage": "en"
+          },
+          {
+            "@type": "NewsArticle",
+            "headline": "Nieuwe leiding bij uitgever Reshift Digital",
+            "name": "Nieuwe leiding bij uitgever Reshift Digital | Emerce",
+            "url": "https://www.emerce.nl/nieuws/nieuwe-leiding-uitgever-reshift-digital",
+            "datePublished": "2026-09-01",
+            "inLanguage": "nl",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Emerce"
+            }
+          },
+          {
+            "@type": "NewsArticle",
+            "headline": "Dutch digital publisher Reshift Digital hands leadership to new management team",
+            "name": "Dutch digital publisher Reshift Digital hands leadership to new management team | EU Startups News",
+            "url": "https://eustartups.news/dutch-digital-publisher-reshift-digital-hands-leadership-to-new-management-team/",
+            "datePublished": "2026-09-01",
+            "inLanguage": "en",
+            "publisher": {
+              "@type": "Organization",
+              "name": "EU Startups News"
+            }
+          },
+          {
+            "@type": "NewsArticle",
+            "headline": "Kevin van Oosteren en Remco de Graaf leiden Reshift Digital",
+            "name": "Kevin van Oosteren en Remco de Graaf leiden Reshift Digital | Marketing Report",
+            "url": "https://marketingreport.nl/kevin-van-oosteren-en-remco-de-graaf-leiden-reshift-digital",
+            "datePublished": "2026-08-31",
+            "inLanguage": "nl",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Marketing Report"
+            }
+          },
+          {
+            "@type": "NewsArticle",
+            "headline": "Kevin van Oosteren van Reshift: GS1-artikelcode maakt producten vindbaar voor AI",
+            "name": "Kevin van Oosteren van Reshift: GS1-artikelcode maakt producten vindbaar voor AI | ANP Persportaal",
+            "url": "https://persportaal.anp.nl/artikel/851a1100-7e17-4473-94a1-fa08005b549d/kevin-van-oosteren-van-reshift-gs1-artikelcode-maakt-producten-vindbaar-voor-ai",
+            "datePublished": "2026-06-25",
+            "inLanguage": "nl",
+            "publisher": {
+              "@type": "Organization",
+              "name": "ANP Persportaal"
+            }
+          },
+          {
+            "@type": "NewsArticle",
+            "headline": "Nieuwe ambassadeurs plaatsen duurzaamheid en digitalisering in spotlights van GS1",
+            "name": "Nieuwe ambassadeurs plaatsen duurzaamheid en digitalisering in spotlights van GS1 | Duurzaam Ondernemen",
+            "url": "https://www.duurzaam-ondernemen.nl/nieuwe-ambassadeurs-plaatsen-duurzaamheid-en-digitalisering-in-spotlights-van-gs1/",
+            "datePublished": "2026-05-20",
+            "inLanguage": "nl",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Duurzaam Ondernemen"
+            }
+          },
+          {
+            "@type": "NewsArticle",
+            "headline": "Kevin van Oosteren benoemd tot managing director Kieskeurig",
+            "name": "Kevin van Oosteren benoemd tot managing director Kieskeurig | Elektro Retail Magazine",
+            "url": "https://elektroretailmagazine.nl/kevin-van-oosteren-benoemd-tot-managing-director-kieskeurig/",
+            "datePublished": "2025-02-27",
+            "inLanguage": "nl",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Elektro Retail Magazine"
+            }
+          },
+          {
+            "@type": "NewsArticle",
+            "headline": "Kevin van Oosteren benoemd tot Managing Director Compare bij Reshift Digital",
+            "name": "Kevin van Oosteren benoemd tot Managing Director Compare bij Reshift Digital | Emerce",
+            "url": "https://www.emerce.nl/wire/kevin-oosteren-benoemd-tot-managing-director-compare-reshift-digital",
+            "datePublished": "2025-02-26",
+            "inLanguage": "nl",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Emerce"
+            }
+          },
+          {
+            "@type": "NewsArticle",
+            "headline": "Kieskeurig profiteert van extra content",
+            "name": "Kieskeurig profiteert van extra content | Emerce",
+            "url": "https://www.emerce.nl/interviews/kieskeurig-profiteert-extra-content",
+            "datePublished": "2020-05-25",
+            "inLanguage": "nl",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Emerce"
+            }
+          },
+          {
+            "@type": "NewsArticle",
+            "headline": "Reshift Digital vernieuwt de directie: Kevin van Oosteren en Remco de Graaf aan het roer",
+            "name": "Reshift Digital vernieuwt de directie: Kevin van Oosteren en Remco de Graaf aan het roer | Reshift Digital",
+            "url": "https://www.reshift.nl/nieuws/reshift-digital-vernieuwt-de-directie-kevin-van-oosteren-en-remco-de-graaf-aan-het-roer/",
+            "datePublished": "2026-08-31",
+            "inLanguage": "nl",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Reshift Digital"
+            }
+          },
+          {
+            "@type": "NewsArticle",
+            "headline": "GS1 artikelcode maakt producten vindbaar voor AI",
+            "name": "GS1 artikelcode maakt producten vindbaar voor AI | GS1 Nederland",
+            "url": "https://www.gs1.nl/gs1-in-actie/nieuws-en-events/nieuws/2026/gs1-artikelcode-maakt-producten-vindbaar-voor-ai/",
+            "datePublished": "2026-06-25",
+            "inLanguage": "nl",
+            "publisher": {
+              "@type": "Organization",
+              "name": "GS1 Nederland"
+            }
+          },
+          {
+            "@type": "NewsArticle",
+            "headline": "Nieuwe ambassadeurs plaatsen duurzaamheid en digitalisering in spotlights van GS1",
+            "name": "Nieuwe ambassadeurs plaatsen duurzaamheid en digitalisering in spotlights van GS1 | GS1 Nederland",
+            "url": "https://www.gs1.nl/gs1-in-actie/nieuws-en-events/nieuws/2026/nieuwe-ambassadeurs-plaatsen-duurzaamheid-en-digitalisering-in-spotlights-van-gs1/",
+            "datePublished": "2026-05-20",
+            "inLanguage": "nl",
+            "publisher": {
+              "@type": "Organization",
+              "name": "GS1 Nederland"
+            }
+          },
+          {
+            "@type": "NewsArticle",
+            "headline": "Kevin van Oosteren benoemd tot managing director Kieskeurig",
+            "name": "Kevin van Oosteren benoemd tot managing director Kieskeurig | Reshift Digital",
+            "url": "https://www.reshift.nl/nieuws/kevin-van-oosteren-managing-director-kieskeurig/",
+            "datePublished": "2025-02-26",
+            "inLanguage": "nl",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Reshift Digital"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://wijntripje.nl/#organization",
+      "name": "Wijntripje.nl",
+      "url": "https://wijntripje.nl/",
+      "founder": [
+        {
+          "@id": "https://www.kevinvanoosteren.nl/#person"
+        },
+        {
+          "@id": "https://wijntripje.nl/#frank-verbrugge"
+        }
+      ],
+      "foundingDate": "2026-02",
+      "parentOrganization": {
+        "@id": "https://wijntripje.nl/#kf-online-services"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q140234777"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://weintrips.de/#organization",
+      "name": "Weintrips.de",
+      "url": "https://weintrips.de/",
+      "founder": [
+        {
+          "@id": "https://www.kevinvanoosteren.nl/#person"
+        },
+        {
+          "@id": "https://wijntripje.nl/#frank-verbrugge"
+        }
+      ],
+      "parentOrganization": {
+        "@id": "https://wijntripje.nl/#kf-online-services"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q141983916"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://wijntripje.nl/#kf-online-services",
+      "name": "KF Online Services",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q141983913"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://wijntripje.nl/#frank-verbrugge",
+      "name": "Frank Verbrugge"
+    }
+  ]
+}

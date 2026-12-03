@@ -1,0 +1,37 @@
+# Menno van Voorst
+
+> Product engineer in Kortenhoef, near Hilversum (the Netherlands). AI writes most of his code, so he goes further: into e-commerce, data and the people who use what he builds.
+
+Menno wrote his first code at twelve and studied Communication & Multimedia Design at Hogeschool Utrecht, graduating in 2020. He works on Kieskeurig.nl at Reshift Digital (2024 – now) and is co-owner and the only developer of PeerPep (2020 – now). Most of his work is in JavaScript and TypeScript (React, Next.js, Astro, Node), plus C# for Kieskeurig's product data pipeline. He works in a loop: listen, sketch, build, ship, watch, repeat. AI does the typing; he reviews what it makes and decides what stays.
+
+The site is one page, in English and in Dutch. Everything below is on it.
+
+## Pages
+
+- [vanvoor.st (English)](https://vanvoor.st/): who Menno is, what he likes to work on, his work, how he works and how to reach him
+- [vanvoor.st/nl (Nederlands)](https://vanvoor.st/nl/): the same page in Dutch
+- [Full text](https://vanvoor.st/llms-full.txt): both pages as Markdown
+
+## Work
+
+- [PeerPep](https://peerpep.eu/): 2020 – now, co-owner and only developer. Group challenges for neighbourhoods, classes and clubs; the reward waits at the shop around the corner. Designed in Figma; web portal in React and TypeScript; React Native app on the [App Store](https://apps.apple.com/nl/app/peerpep/id1565322574) and [Google Play](https://play.google.com/store/apps/details?id=com.peerpep.peerpep).
+- [Kieskeurig.nl](https://www.kieskeurig.nl/): 2024 – now, at Reshift Digital. Dutch price comparison site with sister sites [Comparigo.fr](https://www.comparigo.fr/) and [Comparigo.de](https://www.comparigo.de/). About 2,000 retailer feeds become one catalogue of 15+ million products and 150 million prices. Built the front end, looks after the C# backend, and rebuilt the new-product pipeline with LLMs: from a nightly batch of 100k that failed half the time to about 800k a day, at roughly 75% lower LLM cost.
+- KPN: 2021 – 2023, via Ordina and Saxum. Self-service tools in the KPN app and website that connect to a customer's modem, built as StencilJS web components, with Jest and Cypress tests.
+- Ordina: 2020 – 2022. For UMC Groningen, a tool that gives treatment advice for kidney patients: React front end, Node service running R models.
+- Tweakers: 2019, internship in a UX team of four designers. A/B tests on the live site, and the team's Sketch library.
+
+## On the side
+
+- SLNT.stream: 2020 – 2022, with friends, offline now. Watch YouTube in sync with a Twitch streamer: React, Node, WebSockets, a Chrome extension. Code: [front end](https://github.com/mennovanvoorst/slnt-web), [backend](https://github.com/mennovanvoorst/slnt-node), [Twitch bot](https://github.com/mennovanvoorst/slnt-twitch), [YouTube bot](https://github.com/mennovanvoorst/slnt-youtube).
+- [Q4Care](https://q4care-opleidingen.nl/): freelance. A portal where course participants download certificates and find course material.
+
+## Contact
+
+- [Email](mailto:menno@vanvoor.st): menno@vanvoor.st, always up for a coffee about building, AI or messy data
+- [LinkedIn](https://www.linkedin.com/in/vanvoorst/)
+- [GitHub](https://github.com/mennovanvoorst)
+- [Instagram](https://www.instagram.com/potjemoes)
+
+## Optional
+
+- [Sitemap](https://vanvoor.st/sitemap.xml)

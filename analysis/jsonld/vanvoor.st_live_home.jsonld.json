@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://vanvoor.st/",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://vanvoor.st/#me",
+    "name": "Menno van Voorst",
+    "url": "https://vanvoor.st/",
+    "image": "https://vanvoor.st/me.jpg",
+    "email": "mailto:menno@vanvoor.st",
+    "jobTitle": "Software engineer",
+    "description": "Software engineer and product builder who takes products from the first sketch to production.",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Reshift Digital"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Hogeschool Utrecht"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Kortenhoef",
+      "addressCountry": "NL"
+    },
+    "knowsAbout": [
+      "Software engineering",
+      "Product design",
+      "UX design",
+      "AI-assisted development",
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Astro",
+      "Node.js"
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/vanvoorst/",
+      "https://github.com/mennovanvoorst"
+    ]
+  }
+}
