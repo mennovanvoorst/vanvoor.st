@@ -16,7 +16,7 @@ The site is one page, in English and in Dutch. Everything below is on it.
 
 - [PeerPep](https://peerpep.eu/): 2020 – now, co-owner and only developer. Group challenges for neighbourhoods, classes and clubs; the reward waits at the shop around the corner. Designed in Figma; web portal in React and TypeScript; React Native app on the [App Store](https://apps.apple.com/nl/app/peerpep/id1565322574) and [Google Play](https://play.google.com/store/apps/details?id=com.peerpep.peerpep).
 - [Kieskeurig.nl](https://www.kieskeurig.nl/): 2024 – now, at Reshift Digital. Dutch price comparison site with sister sites [Comparigo.fr](https://www.comparigo.fr/) and [Comparigo.de](https://www.comparigo.de/). About 2,000 retailer feeds become one catalogue of 15+ million products and 150 million prices. Built the front end, looks after the C# backend, and rebuilt the new-product pipeline with LLMs: from a nightly batch of 100k that failed half the time to about 800k a day, at roughly 75% lower LLM cost.
-- KPN: 2021 – 2023, via Ordina and Saxum. Self-service tools in the KPN app and website that connect to a customer's modem, built as StencilJS web components, with Jest and Cypress tests.
+- KPN: 2021 – 2023, via Ordina and Saxum (2022 – 2023). Self-service tools in the KPN app and website that connect to a customer's modem, built as StencilJS web components, with Jest and Cypress tests.
 - Ordina: 2020 – 2022. For UMC Groningen, a tool that gives treatment advice for kidney patients: React front end, Node service running R models.
 - Tweakers: 2019, internship in a UX team of four designers. A/B tests on the live site, and the team's Sketch library.
 

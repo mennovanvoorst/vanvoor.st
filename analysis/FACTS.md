@@ -70,7 +70,7 @@ Order on the page = how the content weights it: PeerPep, Kieskeurig.nl, KPN, Ord
 | 4.2 | **Kieskeurig.nl**, at **Reshift Digital** | "2024 – now, at Reshift Digital" | Employer = Reshift Digital (implied by "at"); product = Kieskeurig.nl | Dutch price comparison site with sister sites **Comparigo.fr** and **Comparigo.de**. ~2,000 retailer feeds → one catalogue of 15M+ products and 150M prices. Built the **front end**, looks after the **C# backend**. Rebuilt the new-product pipeline with **LLMs** turning messy feed data into actions: nightly batch of 100k that failed half the time → ~800k/day at ~75% lower LLM cost. | https://www.kieskeurig.nl/, https://www.comparigo.fr/, https://www.comparigo.de/ | ✅ (job title at Reshift not stated) |
 | 4.3 | **KPN** (client) | "2021 – 2023, via Ordina and Saxum" | Client, through employers/agencies Ordina and Saxum | Self-service tools in the KPN app and website that connect to the customer's modem. Multi-step flows as **StencilJS** web components reading device data via an API, incl. polling until the modem is back online. Migrated older tools from **Angular** and **React** to StencilJS, each with **Jest** and **Cypress** tests. | none | ⚠️ split between Ordina and Saxum years not stated |
 | 4.4 | **Ordina** | "2020 – 2022" | Employer (implied: consultancy that placed him at KPN and UMCG) | For **UMC Groningen**: tool giving treatment advice for kidney patients. React front end → Node service that runs a data strategist's **R** models and stores results so doctors can look them up later. | none | ⚠️ "employer" implied, not stated |
-| 4.5 | **Saxum** | only as "via Ordina and Saxum" (2021–2023) | Agency/employer for KPN | – | none | ⚠️ dates and role unknown |
+| 4.5 | **Saxum** | 2022 – 2023 ("via Ordina and Saxum (2022 – 2023)", added after C10) | Employer that outsourced him to KPN | – | none | ✅ |
 | 4.6 | **Tweakers** | "2019, internship" / "2019, stage" | Internship | UX team of four designers at "one of the biggest tech sites in the Netherlands". Wrote **A/B tests** in JavaScript and CSS on the live site. Learned that users and data can disagree and both are right. Set up the team's **Sketch** library. | none | ✅ |
 | 4.7 | **UMC Groningen** | – | Client of Ordina | see 4.4 | none | ✅ (as client) |
 
@@ -147,9 +147,10 @@ Each of these was added to the copy, in both languages, so the structured data c
 | C6 | Studied CMD at Hogeschool Utrecht, graduated 2020 | "…at Hogeschool Utrecht and graduated in 2020 as half a UX'er." / "…aan de Hogeschool Utrecht, waar ik in 2020 afstudeerde als halve UX'er." | `alumniOf` HU (Remco's name + Wikidata Q4372693), `hasCredential` 2020 |
 | C7 | Instagram: https://www.instagram.com/potjemoes | "…find me on LinkedIn, GitHub and Instagram." / "…op LinkedIn, GitHub en Instagram." | `sameAs`, `rel="me"` |
 | C8 | llms.txt and llms-full.txt wanted | none | `/llms.txt`, `/llms-full.txt` |
+| C10 | Saxum: 2022 – 2023 | KPN date line: "2021 – 2023, via Ordina and Saxum (2022 – 2023)" / "…via Ordina en Saxum (2022 – 2023)" | Saxum OrganizationRole 2022–2023 |
 | C9 | SLNT.stream is offline; code on GitHub (slnt-web front end, slnt-node backend, slnt-twitch and slnt-youtube bots; all public) | "It's offline now, but the code is on GitHub: the front end, the backend and the Twitch and YouTube bots." (linked) / "Het staat niet meer online, maar de code staat op GitHub: …" | `WebApplication #slnt-stream`, 4 × `SoftwareSourceCode` |
 
 ## Still open
 
-- TODO: Saxum years. The page says KPN ran 2021–2023 "via Ordina and Saxum" and Ordina 2020–2022, but not when Saxum started or ended. Saxum's role has no dates until you say.
+- ~~Saxum years~~: 2022 – 2023, confirmed by Menno and now on the page ("via Ordina and Saxum (2022 – 2023)").
 - Reused from the reference sites without asking (veto if you like): Wikidata Q138496947 for Reshift Digital (from Kevin) and Q4372693 for Hogeschool Utrecht (from Remco). Both checked on Wikidata. You have no Wikidata item of your own, and none is used.

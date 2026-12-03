@@ -223,7 +223,7 @@ export function graph(lang, modified) {
     alumniOf: [
       ref(hu),
       { "@type": "OrganizationRole", startDate: "2020", endDate: "2022", alumniOf: ref(ordina) },
-      { "@type": "OrganizationRole", alumniOf: ref(saxum) },
+      { "@type": "OrganizationRole", startDate: "2022", endDate: "2023", alumniOf: ref(saxum) },
       {
         "@type": "OrganizationRole",
         roleName: t("Intern", "Stagiair"),

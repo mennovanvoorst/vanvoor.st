@@ -38,7 +38,7 @@ Group challenges for neighbourhoods, classes and clubs. Nobody wins alone, and t
 
 Where tech, commerce and data meet. A Dutch price comparison site, with sister sites abroad like [Comparigo.fr](https://www.comparigo.fr/) and [Comparigo.de](https://www.comparigo.de/). About 2,000 retailer feeds, in different formats and languages, have to become one catalogue of more than 15 million products and 150 million prices. I built the front end and look after the C# backend that makes that happen. Recently I rebuilt the pipeline that adds new products, with LLMs turning messy feed data into actions: from a nightly batch of 100k that failed half the time to about 800k a day, at roughly 75% lower LLM cost.
 
-#### KPN (2021 – 2023, via Ordina and Saxum)
+#### KPN (2021 – 2023, via Ordina and Saxum (2022 – 2023))
 
 Self-service tools in the KPN app and website that connect to a customer's modem, so people can fix problems without calling support. I turned designs for long, multi-step flows into StencilJS web components. They read device data through an API and pick the next step from it, including polling to see when a modem is back online. I also moved older tools from Angular and React to StencilJS and gave each of them Jest and Cypress tests.
 
@@ -110,7 +110,7 @@ Groepsuitdagingen voor buurten, klassen en clubs. Niemand wint alleen, en de bel
 
 Waar techniek, commerce en data samenkomen. Een Nederlandse prijsvergelijker, met zustersites in het buitenland zoals [Comparigo.fr](https://www.comparigo.fr/) en [Comparigo.de](https://www.comparigo.de/). Zo'n 2.000 feeds van winkels, in verschillende formaten en talen, moeten samen één catalogus worden van ruim 15 miljoen producten en 150 miljoen prijzen. Ik bouwde de frontend en beheer de C#-backend die dat voor elkaar krijgt. Onlangs heb ik de pijplijn voor nieuwe producten omgebouwd, met LLM's die rommelige feeddata omzetten in acties: van een nachtelijke batch van 100k die de helft van de keren mislukte naar zo'n 800k per dag, tegen ongeveer 75% lagere LLM-kosten.
 
-#### KPN (2021 – 2023, via Ordina en Saxum)
+#### KPN (2021 – 2023, via Ordina en Saxum (2022 – 2023))
 
 Selfservicetools in de KPN-app en op de website die verbinding maken met het modem van de klant, zodat mensen problemen zelf kunnen oplossen zonder de klantenservice te bellen. Ontwerpen voor lange flows met meerdere stappen zette ik om in StencilJS-webcomponenten. Die lezen via een API apparaatgegevens uit en kiezen op basis daarvan de volgende stap, inclusief polling om te zien wanneer een modem weer online is. Ook zette ik oudere tools over van Angular en React naar StencilJS en schreef ik voor elk ervan Jest- en Cypress-tests.
 
