@@ -36,7 +36,7 @@ Group challenges for neighbourhoods, classes and clubs. Nobody wins alone, and t
 
 #### [Kieskeurig.nl](https://www.kieskeurig.nl/) (2024 – now, at Reshift Digital)
 
-Where tech, commerce and data meet. A Dutch price comparison site, with sister sites abroad like [Comparigo.fr](https://www.comparigo.fr/) and [Comparigo.de](https://www.comparigo.de/). About 2,000 retailer feeds, in different formats and languages, have to become one catalogue of more than 15 million products and 150 million prices. I built the front end and look after the C# backend that makes that happen. Recently I rebuilt the pipeline that adds new products, with LLMs turning messy feed data into actions: from a nightly batch of 100k that failed half the time to about 800k a day, at roughly 75% lower LLM cost.
+Where tech and data meet. A Dutch price comparison site, with sister sites abroad like [Comparigo.fr](https://www.comparigo.fr/) and [Comparigo.de](https://www.comparigo.de/). About 2,000 retailer feeds, in different formats and languages, have to become one catalogue of more than 15 million products and 150 million prices. I built the front end and look after the C# backend that makes that happen. Recently I rebuilt the pipeline that adds new products, with LLMs turning messy feed data into actions: from a nightly batch of 100k that failed half the time to about 800k a day, at roughly 75% lower LLM cost.
 
 #### KPN (2021 – 2023, via Ordina and Saxum (2022 – 2023))
 
@@ -108,7 +108,7 @@ Groepsuitdagingen voor buurten, klassen en clubs. Niemand wint alleen, en de bel
 
 #### [Kieskeurig.nl](https://www.kieskeurig.nl/) (2024 – nu, bij Reshift Digital)
 
-Waar techniek, commerce en data samenkomen. Een Nederlandse prijsvergelijker, met zustersites in het buitenland zoals [Comparigo.fr](https://www.comparigo.fr/) en [Comparigo.de](https://www.comparigo.de/). Zo'n 2.000 feeds van winkels, in verschillende formaten en talen, moeten samen één catalogus worden van ruim 15 miljoen producten en 150 miljoen prijzen. Ik bouwde de frontend en beheer de C#-backend die dat voor elkaar krijgt. Onlangs heb ik de pijplijn voor nieuwe producten omgebouwd, met LLM's die rommelige feeddata omzetten in acties: van een nachtelijke batch van 100k die de helft van de keren mislukte naar zo'n 800k per dag, tegen ongeveer 75% lagere LLM-kosten.
+Waar techniek en data samenkomen. Een Nederlandse prijsvergelijker, met zustersites in het buitenland zoals [Comparigo.fr](https://www.comparigo.fr/) en [Comparigo.de](https://www.comparigo.de/). Zo'n 2.000 feeds van winkels, in verschillende formaten en talen, moeten samen één catalogus worden van ruim 15 miljoen producten en 150 miljoen prijzen. Ik bouwde de frontend en beheer de C#-backend die dat voor elkaar krijgt. Onlangs heb ik de pijplijn voor nieuwe producten omgebouwd, met LLM's die rommelige feeddata omzetten in acties: van een nachtelijke batch van 100k die de helft van de keren mislukte naar zo'n 800k per dag, tegen ongeveer 75% lagere LLM-kosten.
 
 #### KPN (2021 – 2023, via Ordina en Saxum (2022 – 2023))
 
