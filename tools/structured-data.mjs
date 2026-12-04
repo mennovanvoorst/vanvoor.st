@@ -184,16 +184,16 @@ export function graph(lang, modified) {
     email: "mailto:menno@vanvoor.st",
     jobTitle: "Product engineer",
     description: t(
-      "Product engineer in Kortenhoef, near Hilversum. AI writes most of his code, so he goes further: into e-commerce, data and the people who use what he builds.",
-      "Product engineer in Kortenhoef, bij Hilversum. AI schrijft het grootste deel van zijn code, dus gaat hij verder dan de code: e-commerce, data en de mensen die gebruiken wat hij bouwt.",
+      "Product engineer in Kortenhoef, near Hilversum. AI writes most of his code, so he goes further: into data and the people who use what he builds.",
+      "Product engineer in Kortenhoef, bij Hilversum. AI schrijft het grootste deel van zijn code, dus gaat hij verder dan de code: data en de mensen die gebruiken wat hij bouwt.",
     ),
     address: { "@type": "PostalAddress", addressLocality: "Kortenhoef", addressCountry: "NL" },
     hasOccupation: {
       "@type": "Occupation",
       name: "Product engineer",
       description: t(
-        "Builds products where tech, commerce, data and people all have to fit. AI writes most of the code; every step from listening to shipping and watching stays his.",
-        "Bouwt producten waarin techniek, commerce, data en mensen allemaal in elkaar moeten passen. AI schrijft het grootste deel van de code; elke stap van luisteren tot live zetten en kijken blijft van hem.",
+        "Builds products where tech, data and people all have to fit. AI writes most of the code; every step from listening to shipping and watching stays his.",
+        "Bouwt producten waarin techniek, data en mensen allemaal in elkaar moeten passen. AI schrijft het grootste deel van de code; elke stap van luisteren tot live zetten en kijken blijft van hem.",
       ),
       occupationLocation: { "@type": "City", name: "Kortenhoef" },
       skills: ["JavaScript", "TypeScript", "React", "React Native", "Next.js", "Astro", "Node.js", "C#", "Figma"],
@@ -244,10 +244,6 @@ export function graph(lang, modified) {
       recognizedBy: ref(hu),
     },
     knowsAbout: [
-      "E-commerce",
-      t("Price comparison", "Prijsvergelijking"),
-      t("Product feeds", "Productfeeds"),
-      t("Product data pipelines", "Productdatapijplijnen"),
       t("Large language models (LLMs)", "Large language models (LLM's)"),
       t("Building software with AI", "Software bouwen met AI"),
       t("UX design", "UX-design"),
@@ -286,8 +282,8 @@ export function graph(lang, modified) {
     url: page,
     name: "Menno van Voorst · Product engineer",
     description: t(
-      "Product engineer near Hilversum. AI writes most of my code, so I go further: into e-commerce, data and the people who use what I build.",
-      "Product engineer vlak bij Hilversum. AI schrijft het grootste deel van mijn code, dus ga ik verder dan de code: e-commerce, data en de mensen die gebruiken wat ik bouw.",
+      "Product engineer near Hilversum. AI writes most of my code, so I go further: into data and the people who use what I build.",
+      "Product engineer vlak bij Hilversum. AI schrijft het grootste deel van mijn code, dus ga ik verder dan de code: data en de mensen die gebruiken wat ik bouw.",
     ),
     inLanguage: lang,
     isPartOf: ref(website),

@@ -1,6 +1,6 @@
 # Menno van Voorst
 
-> Product engineer in Kortenhoef, near Hilversum (the Netherlands). AI writes most of his code, so he goes further: into e-commerce, data and the people who use what he builds.
+> Product engineer in Kortenhoef, near Hilversum (the Netherlands). AI writes most of his code, so he goes further: into data and the people who use what he builds.
 
 Menno wrote his first code at twelve and studied Communication & Multimedia Design at Hogeschool Utrecht, graduating in 2020. He works on Kieskeurig.nl at Reshift Digital (2024 – now) and is co-owner and the only developer of PeerPep (2020 – now). Most of his work is in JavaScript and TypeScript (React, Next.js, Astro, Node), plus C# for Kieskeurig's product data pipeline. He works in a loop: listen, sketch, build, ship, watch, repeat. AI does the typing; he reviews what it makes and decides what stays.
 

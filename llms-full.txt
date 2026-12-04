@@ -10,7 +10,7 @@ Code used to be my puzzle. AI solved it. So I found bigger ones.
 
 I'm Menno, and I build things. I wrote my first code at twelve. Later I studied Communication & Multimedia Design at Hogeschool Utrecht and graduated in 2020 as half a UX'er. But for years, the code itself was the puzzle I loved.
 
-Then AI got good at that puzzle. I could mourn it, or I could use it. I chose to use it. Now I build things I could never have built on my own, and I go further than the code: into e-commerce, into data, into what people actually do with what I make.
+Then AI got good at that puzzle. I could mourn it, or I could use it. I chose to use it. Now I build things I could never have built on my own, and I go further than the code: into data, into what people actually do with what I make.
 
 Because “developer” isn't enough anymore. What counts is knowing the rest: how a retailer's feed becomes a price on a page, why the data says one thing and users say another, and what makes people come back. AI can write the code. It can't feel which call is right.
 
@@ -18,7 +18,7 @@ I build for people. Get that right, and the rest follows.
 
 ### What I like to work on
 
-**Bigger puzzles than code.** Products where tech, commerce, data and people all have to fit.
+**Bigger puzzles than code.** Products where tech, data and people all have to fit.
 
 **Things that serve something bigger.** Like a neighbourhood pulling something off together.
 
@@ -82,7 +82,7 @@ Code was mijn puzzel. AI loste hem op. Nu zoek ik grotere puzzels.
 
 Ik ben Menno, en ik bouw dingen. Mijn eerste code schreef ik toen ik twaalf was. Later studeerde ik Communication & Multimedia Design aan de Hogeschool Utrecht, waar ik in 2020 afstudeerde als halve UX'er. Maar jarenlang was de code zelf de puzzel waar ik van hield.
 
-Toen werd AI goed in die puzzel. Daar kon ik om treuren, of ik kon het gebruiken. Ik koos voor dat laatste. Nu bouw ik dingen die ik in mijn eentje nooit had kunnen maken, en ga ik verder dan de code: ik duik in e-commerce, in data en in wat mensen echt doen met wat ik maak.
+Toen werd AI goed in die puzzel. Daar kon ik om treuren, of ik kon het gebruiken. Ik koos voor dat laatste. Nu bouw ik dingen die ik in mijn eentje nooit had kunnen maken, en ga ik verder dan de code: ik duik in data en in wat mensen echt doen met wat ik maak.
 
 Want „developer” is niet meer genoeg. Het gaat om de rest: hoe de feed van een winkel een prijs op een pagina wordt, waarom de data het ene zegt en gebruikers het andere, en waarom mensen terugkomen. AI kan de code schrijven. Het kan niet aanvoelen welke keuze klopt.
 
@@ -90,7 +90,7 @@ Ik bouw voor mensen. Doe je dat goed, dan volgt de rest.
 
 ### Waar ik graag aan werk
 
-**Grotere puzzels dan code.** Producten waarin techniek, commerce, data en mensen allemaal in elkaar moeten passen.
+**Grotere puzzels dan code.** Producten waarin techniek, data en mensen allemaal in elkaar moeten passen.
 
 **Dingen die bijdragen aan iets groters.** Zoals een buurt die samen iets voor elkaar krijgt.
 

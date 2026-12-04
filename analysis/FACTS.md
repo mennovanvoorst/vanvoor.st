@@ -44,17 +44,17 @@ Status:
 |---|---|---|---|---|---|
 | 3.1 | Occupation: **Product engineer** | "Product engineer in Kortenhoef…"; title "Menno van Voorst · Product engineer" | "Product engineer in Kortenhoef…" | L6, L83–84 | ✅ |
 | 3.2 | Tagline | "Code used to be my puzzle. AI solved it. So I found bigger ones." | "Code was mijn puzzel. AI loste hem op. Nu zoek ik grotere puzzels." | lead, L87–88; og:description L17 | ✅ |
-| 3.3 | Meta description | "Product engineer near Hilversum. AI writes most of my code, so I go further: into e-commerce, data and the people who use what I build." | "Product engineer vlak bij Hilversum. AI schrijft het grootste deel van mijn code, dus ga ik verder dan de code: e-commerce, data en de mensen die gebruiken wat ik bouw." | L7; script.js L802 | ✅ |
+| 3.3 | Meta description | "Product engineer near Hilversum. AI writes most of my code, so I go further: into data and the people who use what I build." | "Product engineer vlak bij Hilversum. AI schrijft het grootste deel van mijn code, dus ga ik verder dan de code: data en de mensen die gebruiken wat ik bouw." | L7; script.js L802 | ✅ |
 | 3.4 | Wrote first code at twelve | "I wrote my first code at twelve." | "…toen ik twaalf was." | intro, L90–91 | ✅ (no birth year, so no birthDate) |
 | 3.5 | "Half a UX'er" | "graduated in 2020 as half a UX'er" | "afstudeerde als halve UX'er" | intro, L90–91 | ✅ |
 | 3.6 | Uses AI for most of the coding; reviews what AI makes and decides what stays | "AI took over the typing. Every step of the loop is still mine… I review what it makes and decide what stays." | "AI nam het typwerk over… Ik controleer wat eruit komt en beslis wat blijft." | How I work, L194–195 | ✅ |
-| 3.7 | Works beyond code: e-commerce, data, users | "I go further than the code: into e-commerce, into data, into what people actually do with what I make." | "…de e-commerce in, de data in, en in wat mensen echt doen met wat ik maak." | intro, L93–94 | ✅ |
+| 3.7 | Works beyond code: data, users | "I go further than the code: into data, into what people actually do with what I make." | "…ik duik in data en in wat mensen echt doen met wat ik maak." | intro, L93–94 | ✅ |
 | 3.8 | "I build for people." | "I build for people. Get that right, and the rest follows." | "Ik bouw voor mensen…" | intro, L99–100 | ✅ |
 | 3.9 | Way of working: listen → sketch → build → ship → watch → repeat | loop | luisteren → schetsen → bouwen → live zetten → kijken → herhalen | How I work, L177–192 | ✅ |
 | 3.10 | Works best close to users; figures things out independently; speaks up; attention to empty states and error messages | | | How I work, L200–201 | ✅ |
 
 ### Interests ("What I like to work on", L102–118)
-1. Bigger puzzles than code: products where tech, commerce, data and people all have to fit.
+1. Bigger puzzles than code: products where tech, data and people all have to fit.
 2. Things that serve something bigger, like a neighbourhood pulling something off together.
 3. Messy data made useful: a heap of feeds that don't agree.
 4. Close to users: data says what they do, talking to them says why.
@@ -95,7 +95,7 @@ Order on the page = how the content weights it: PeerPep, Kieskeurig.nl, KPN, Ord
 **Testing**: Jest, Cypress (L139); A/B testing (L151).
 **Design tools**: Figma (L127), Sketch (L151).
 **Infra**: WebSockets, DigitalOcean, NGINX, Redis, PostgreSQL (L163). Chrome extension (L163).
-**Domains**: e-commerce (L93, L105), price comparison / product feeds / product data pipelines (L133, L197), data (L93, L111), LLMs (L133), AI-assisted development (L194), UX (L90, L151), user research ("talking to them", L114), web components (L139).
+**Domains** (e-commerce, price comparison, product feeds and product data pipelines are **not** claimed as Menno's expertise, see C11; they only describe the Kieskeurig work): data (L93, L111), LLMs (L133), AI-assisted development (L194), UX (L90, L151), user research ("talking to them", L114), web components (L139).
 **Stack attitude**: "I'm not attached to one stack… happy to work wherever the problem is." (L197)
 
 ## 8. Contact and profiles
@@ -148,6 +148,7 @@ Each of these was added to the copy, in both languages, so the structured data c
 | C7 | Instagram: https://www.instagram.com/potjemoes | "…find me on LinkedIn, GitHub and Instagram." / "…op LinkedIn, GitHub en Instagram." | `sameAs`, `rel="me"` |
 | C8 | llms.txt and llms-full.txt wanted | none | `/llms.txt`, `/llms-full.txt` |
 | C10 | Saxum: 2022 – 2023 | KPN date line: "2021 – 2023, via Ordina and Saxum (2022 – 2023)" / "…via Ordina en Saxum (2022 – 2023)" | Saxum OrganizationRole 2022–2023 |
+| C11 | Position as product engineer, not e-commerce (2026-12-04) | "e-commerce"/"commerce" removed from the meta description, the intro and "Bigger puzzles than code" (EN + NL). Kieskeurig's own description is unchanged. | knowsAbout drops E-commerce, Price comparison, Product feeds, Product data pipelines; descriptions follow the copy |
 | C9 | SLNT.stream is offline; code on GitHub (slnt-web front end, slnt-node backend, slnt-twitch and slnt-youtube bots; all public) | "It's offline now, but the code is on GitHub: the front end, the backend and the Twitch and YouTube bots." (linked) / "Het staat niet meer online, maar de code staat op GitHub: …" | `WebApplication #slnt-stream`, 4 × `SoftwareSourceCode` |
 
 ## Still open
