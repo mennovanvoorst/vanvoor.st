@@ -95,7 +95,7 @@ Order on the page = how the content weights it: PeerPep, Kieskeurig.nl, KPN, Ord
 **Testing**: Jest, Cypress (L139); A/B testing (L151).
 **Design tools**: Figma (L127), Sketch (L151).
 **Infra**: WebSockets, DigitalOcean, NGINX, Redis, PostgreSQL (L163). Chrome extension (L163).
-**Domains** (e-commerce, price comparison, product feeds and product data pipelines are **not** claimed as Menno's expertise, see C11; they only describe the Kieskeurig work): data (L93, L111), LLMs (L133), AI-assisted development (L194), UX (L90, L151), user research ("talking to them", L114), web components (L139).
+**Domains** ("e-commerce" is **not** claimed as Menno's expertise, see C11): price comparison / product feeds / product data pipelines (Kieskeurig entry and How I work), data (L93, L111), LLMs (L133), AI-assisted development (L194), UX (L90, L151), user research ("talking to them", L114), web components (L139).
 **Stack attitude**: "I'm not attached to one stack… happy to work wherever the problem is." (L197)
 
 ## 8. Contact and profiles
@@ -148,7 +148,7 @@ Each of these was added to the copy, in both languages, so the structured data c
 | C7 | Instagram: https://www.instagram.com/potjemoes | "…find me on LinkedIn, GitHub and Instagram." / "…op LinkedIn, GitHub en Instagram." | `sameAs`, `rel="me"` |
 | C8 | llms.txt and llms-full.txt wanted | none | `/llms.txt`, `/llms-full.txt` |
 | C10 | Saxum: 2022 – 2023 | KPN date line: "2021 – 2023, via Ordina and Saxum (2022 – 2023)" / "…via Ordina en Saxum (2022 – 2023)" | Saxum OrganizationRole 2022–2023 |
-| C11 | Position as product engineer, not e-commerce (2026-12-04) | "e-commerce"/"commerce" removed from the meta description, the intro and "Bigger puzzles than code" (EN + NL). Kieskeurig's own description is unchanged. | knowsAbout drops E-commerce, Price comparison, Product feeds, Product data pipelines; descriptions follow the copy |
+| C11 | Position as product engineer, not e-commerce (2026-12-04) | "e-commerce"/"commerce" removed from the meta description, the intro and "Bigger puzzles than code" (EN + NL). Kieskeurig's own description is unchanged. | knowsAbout drops only "E-commerce" (price comparison, product feeds and product data pipelines stay); descriptions follow the copy |
 | C9 | SLNT.stream is offline; code on GitHub (slnt-web front end, slnt-node backend, slnt-twitch and slnt-youtube bots; all public) | "It's offline now, but the code is on GitHub: the front end, the backend and the Twitch and YouTube bots." (linked) / "Het staat niet meer online, maar de code staat op GitHub: …" | `WebApplication #slnt-stream`, 4 × `SoftwareSourceCode` |
 
 ## Still open

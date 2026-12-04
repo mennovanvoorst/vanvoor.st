@@ -244,6 +244,9 @@ export function graph(lang, modified) {
       recognizedBy: ref(hu),
     },
     knowsAbout: [
+      t("Price comparison", "Prijsvergelijking"),
+      t("Product feeds", "Productfeeds"),
+      t("Product data pipelines", "Productdatapijplijnen"),
       t("Large language models (LLMs)", "Large language models (LLM's)"),
       t("Building software with AI", "Software bouwen met AI"),
       t("UX design", "UX-design"),
