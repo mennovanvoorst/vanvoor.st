@@ -188,7 +188,10 @@ export function graph(lang, modified) {
       "Product engineer in Kortenhoef, bij Hilversum. AI schrijft het grootste deel van zijn code, dus gaat hij verder dan de code: data en de mensen die gebruiken wat hij bouwt.",
     ),
     address: { "@type": "PostalAddress", addressLocality: "Kortenhoef", addressCountry: "NL" },
-    hasOccupation: {
+    // Product engineer first (the title on the page), and still a developer: the page says
+    // "the only developer", "across the whole stack", and lists the front ends and backends he built.
+    hasOccupation: [
+    {
       "@type": "Occupation",
       name: "Product engineer",
       description: t(
@@ -196,8 +199,19 @@ export function graph(lang, modified) {
         "Bouwt producten waarin techniek, data en mensen allemaal in elkaar moeten passen. AI schrijft het grootste deel van de code; elke stap van luisteren tot live zetten en kijken blijft van hem.",
       ),
       occupationLocation: { "@type": "City", name: "Kortenhoef" },
-      skills: ["JavaScript", "TypeScript", "React", "React Native", "Next.js", "Astro", "Node.js", "C#", "Figma"],
+      skills: ["Figma", t("UX design", "UX-design"), t("A/B testing", "A/B-testen"), t("Building software with AI", "Software bouwen met AI")],
     },
+    {
+      "@type": "Occupation",
+      name: t("Software developer", "Softwaredeveloper"),
+      description: t(
+        "Works across the whole stack: front ends in React and TypeScript, backends in Node and C#, and the React Native app at PeerPep.",
+        "Werkt over de hele stack: frontends in React en TypeScript, backends in Node en C#, en de React Native-app van PeerPep.",
+      ),
+      occupationLocation: { "@type": "City", name: "Kortenhoef" },
+      skills: ["JavaScript", "TypeScript", "React", "React Native", "Next.js", "Astro", "Node.js", "C#", "StencilJS", "Jest", "Cypress", "PostgreSQL"],
+    },
+    ],
     worksFor: [ref(reshift), ref(peerpep)],
     memberOf: [
       {
@@ -244,6 +258,8 @@ export function graph(lang, modified) {
       recognizedBy: ref(hu),
     },
     knowsAbout: [
+      t("Software development", "Softwareontwikkeling"),
+      t("Full-stack development", "Full-stack development"),
       t("Price comparison", "Prijsvergelijking"),
       t("Product feeds", "Productfeeds"),
       t("Product data pipelines", "Productdatapijplijnen"),
