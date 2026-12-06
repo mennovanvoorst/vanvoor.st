@@ -36,7 +36,7 @@ sitemap.xml    a very short map, generated
 llms.txt       the site in a nutshell, for AI assistants (written by hand)
 llms-full.txt  the whole page as Markdown, generated
 tools/         the build, the checks, the structured data, the share image and the LinkedIn banner
-analysis/      notes behind the structured data (no need to deploy it)
+analysis/      notes behind the structured data (not deployed)
 ```
 
 ## Two languages, two themes
@@ -56,7 +56,7 @@ node tools/build.mjs            # dateModified = today
 node tools/build.mjs 2026-12-03 # or a date of your choosing
 ```
 
-No dependencies, just Node. It writes the structured data into `index.html`, generates `nl/index.html`, `sitemap.xml` and `llms-full.txt`, and then runs `tools/check.mjs`. Commit what it writes; the host still only serves files.
+No dependencies, just Node. It writes the structured data into `index.html`, generates `nl/index.html`, `sitemap.xml` and `llms-full.txt`, and then runs `tools/check.mjs`. Commit what it writes; the host only copies files.
 
 The structured data (JSON-LD) lives in `tools/structured-data.mjs`, in both languages. It may only say what the page says: change the page first, then that file. The check makes sure every `@id` resolves, every URL in the data is a link on the page, every organisation is named in the text, and canonical, hreflang, `rel="me"` and `sameAs` agree. `analysis/FACTS.md` lists every fact and where it comes from.
 
@@ -93,7 +93,9 @@ Yes, it's basically a sandwich.
 
 ## Deploying
 
-Upload the files to any static host. Netlify, Vercel, Cloudflare Pages and GitHub Pages all pick up `404.html` on their own.
+Cloudflare Pages deploys `main` on every push. It runs `node tools/dist.mjs`, which copies only the files the site serves into `dist/`, and publishes that folder. So `analysis/`, `tools/` and this README stay off the web.
+
+On another static host, do the same: run `node tools/dist.mjs` and upload `dist/`. Netlify, Vercel, Cloudflare Pages and GitHub Pages all pick up `404.html` on their own.
 
 ---
 
